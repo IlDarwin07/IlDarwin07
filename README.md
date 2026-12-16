@@ -47,6 +47,7 @@ Esempio: [Ciarlantini](https://github.com/IlDarwin07/Ciarlantini)
 ## Contatti
 
 - Email: [danyele082007@gmail.com](mailto:danyele082007@gmail.com)
+- LinkedIn: [linkedin.com/in/daniele-signorile-7185673b0](https://www.linkedin.com/in/daniele-signorile-7185673b0/)
 - GitHub: [github.com/IlDarwin07](https://github.com/IlDarwin07)
 - Portfolio: [ildarwin07.github.io/portfolio](https://ildarwin07.github.io/portfolio/)
 
